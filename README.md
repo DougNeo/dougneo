@@ -8,6 +8,9 @@
   <a href="https://github.com/DougNeo">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://dev.to/dougneo">
+    <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/dougneo">
     <img src="https://img.shields.io/badge/Aberto_a_propostas-00ff88?style=for-the-badge&logoColor=black" />
   </a>
@@ -25,6 +28,7 @@ Construo APIs robustas com **Ruby on Rails** e **Elixir**, automatizo infraestru
 
 - 📍 Espírito Santo, Brasil
 - 💎 Autor da gem [**cpf_cnpj_plus**](https://rubygems.org/gems/cpf_cnpj_plus), publicada no RubyGems
+- ✍️ Escrevo no [dev.to](https://dev.to/dougneo). Último post: [**O CNPJ agora tem letras. Seu sistema já sabe disso?**](https://dev.to/dougneo/o-cnpj-agora-tem-letras-seu-sistema-ja-sabe-disso-112g)
 - 🔭 Foco atual: **Pentest**, **hardening de sistemas** e **pipelines DevOps**
 - 🤖 Automação de fluxos com **N8N**
 
@@ -82,7 +86,7 @@ Se você tem uma vaga ou um projeto em mente, me chama no [LinkedIn](https://www
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=DougNeo&show_icons=true&theme=merko"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=DougNeo&show_icons=true&theme=merko&hide_rank=true"/>
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DougNeo&layout=compact&langs_count=7&theme=merko"/>
 </div>
 
