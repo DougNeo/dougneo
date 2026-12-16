@@ -1,12 +1,15 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=200&section=header&text=Douglas%20Silva&fontSize=45&fontColor=00ff88&animation=fadeIn&fontAlignY=38&desc=Back-end%20·%20DevOps%20·%20CyberSecurity&descAlignY=55&descColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=200&section=header&text=Douglas%20Silva&fontSize=45&fontColor=00ff88&animation=fadeIn&fontAlignY=38&desc=Ruby%20on%20Rails%20·%20Back-end%20·%20DevOps%20·%20CyberSecurity&descAlignY=55&descColor=ffffff" />
 <br>
   <a href="https://www.linkedin.com/in/dougneo">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/DougNeo">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/dougneo">
+    <img src="https://img.shields.io/badge/Aberto_a_propostas-00ff88?style=for-the-badge&logoColor=black" />
   </a>
 
 </div>
@@ -17,12 +20,30 @@
 
 > _"Building secure systems, one layer at a time."_
 
-Desenvolvedor **Back-end** com foco crescente em **DevOps** e **Segurança Ofensiva**.  
+Desenvolvedor **Back-end** com foco em **Ruby on Rails** e crescente em **DevOps** e **Segurança Ofensiva**.  
 Construo APIs robustas com **Ruby on Rails** e **Elixir**, automatizo infraestrutura com **Docker** e **CI/CD**, e estudo ativamente **Penetration Testing** e análise de vulnerabilidades.
 
 - 📍 Espírito Santo, Brasil
+- 💎 Autor da gem [**cpf_cnpj_plus**](https://rubygems.org/gems/cpf_cnpj_plus), publicada no RubyGems
 - 🔭 Foco atual: **Pentest**, **hardening de sistemas** e **pipelines DevOps**
 - 🤖 Automação de fluxos com **N8N**
+
+---
+
+## 💼 Aberto a propostas
+
+Estou disponível para novas oportunidades como **desenvolvedor Ruby on Rails / Back-end**, em regime **CLT, PJ ou freelance**, remoto ou presencial no Espírito Santo.
+
+Se você tem uma vaga ou um projeto em mente, me chama no [LinkedIn](https://www.linkedin.com/in/dougneo). 🤝
+
+---
+
+## 🛠️ Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---------|-----------|-------|
+| 💎 [**cpf_cnpj_plus**](https://github.com/DougNeo/cpf_cnpj_plus) [![Gem Version](https://img.shields.io/gem/v/cpf_cnpj_plus.svg)](https://rubygems.org/gems/cpf_cnpj_plus) | Gem para validar, formatar, gerar e mascarar CPF e CNPJ, já com suporte ao **CNPJ alfanumérico**. Validador para Rails, CLI e 100% de cobertura de testes. | Ruby · Rails · RSpec · GitHub Actions |
+| 📚 [**tabnews_kindle**](https://github.com/DougNeo/tabnews_kindle) | Plugin do KOReader para ler o [TabNews](https://www.tabnews.com.br) no Kindle, com leitura offline, busca e tabcoins. | Lua · KOReader |
 
 ---
 
@@ -61,7 +82,7 @@ Construo APIs robustas com **Ruby on Rails** e **Elixir**, automatizo infraestru
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=DougNeo&show_icons=true&theme=merko&include_all_commits=true&count_private=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=DougNeo&show_icons=true&theme=merko"/>
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DougNeo&layout=compact&langs_count=7&theme=merko"/>
 </div>
 
@@ -83,6 +104,5 @@ Construo APIs robustas com **Ruby on Rails** e **Elixir**, automatizo infraestru
 ---
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DougNeo&theme=merko&hide_border=true" />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=120&section=footer" />
 </div>
